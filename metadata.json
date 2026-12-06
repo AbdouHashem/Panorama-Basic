@@ -1,0 +1,6 @@
+{
+  "name": "نيو بانوراما ريزورت — New Panorama Resort",
+  "description": "موقع ريزورت نيو بانوراما على بحيرة قارون بالفيوم: إقامة هادية، حمامات سباحة، رحلة الجزيرة، وقاعات مناسبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

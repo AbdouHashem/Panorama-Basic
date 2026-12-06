@@ -1,0 +1,18 @@
+:root {
+  --white: #ffffff;
+  --sky-pale: #eaf2fb;
+  --sand: #f5eedf;
+  --navy: #1b2b66;
+  --dome-blue: #1f3fb8;
+  --dome-blue-hover: #173299;
+  --ink: #1b2b66;
+  --ink-soft: #4a5a8f;
+  --line: #dce5f3;
+
+  --radius-card: 16px;
+  --radius-media: 12px;
+  --shadow-soft: 0 10px 30px rgba(27, 43, 102, 0.06);
+  --shadow-hover: 0 14px 34px rgba(27, 43, 102, 0.1);
+  --section-py: clamp(64px, 9vw, 120px);
+  --container-max: 1200px;
+}
