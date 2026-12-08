@@ -136,7 +136,7 @@ export function HeroBooking() {
           fetchPriority="high"
           decoding="async"
           referrerPolicy="no-referrer"
-          className="w-full h-full object-cover object-[50%_55%]"
+          className="w-full h-full object-cover object-[50%_55%] -scale-x-100"
         />
         <div
           aria-hidden="true"
