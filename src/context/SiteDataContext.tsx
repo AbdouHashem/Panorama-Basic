@@ -98,7 +98,8 @@ interface SiteDataContextValue {
 }
 
 export const RESORT_MEDIA_PRESETS: { label: string; src: string }[] = [
-  { label: 'مباني الريزورت والقباب (Hero)', src: '/assets/aistudio/hero-domes_1938b737.jpg' },
+  { label: 'واجهة الريزورت وقت الغروب (Hero)', src: '/assets/aistudio/Mediterranean_Resort_at_Golden_Hour_3e3e05ae.png' },
+  { label: 'مباني الريزورت والقباب', src: '/assets/aistudio/hero-domes_1938b737.jpg' },
   { label: 'حماما السباحة', src: '/assets/aistudio/pool-wide_0ff33193.jpg' },
   { label: 'عائلة في الريزورت', src: '/assets/aistudio/family-1_bf7672ef.jpg' },
   { label: 'أطفال بجوار المسبح والبحيرة', src: '/assets/aistudio/image_c4cbd9f6.png' },

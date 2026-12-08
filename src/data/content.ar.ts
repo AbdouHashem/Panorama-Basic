@@ -114,8 +114,8 @@ export const contentAr = {
     menuCloseLabel: 'أغلق القائمة',
   },
   hero: {
-    image: '/assets/aistudio/hero-domes_1938b737.jpg',
-    imageAlt: 'مباني نيو بانوراما ريزورت البيضاء بالقباب الزرقاء وحمام السباحة أمام بحيرة قارون',
+    image: '/assets/aistudio/Mediterranean_Resort_at_Golden_Hour_3e3e05ae.png',
+    imageAlt: 'مباني نيو بانوراما ريزورت البيضاء بالقباب الزرقاء وحمام السباحة أمام بحيرة قارون وقت الغروب',
     headline: 'ريزورت على بحيرة قارون',
     subheadline: 'إقامة هادية، ومرافق للعيلة، وقاعات لمناسباتك.',
     bookingBar: {

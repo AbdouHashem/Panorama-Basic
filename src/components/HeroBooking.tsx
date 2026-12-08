@@ -131,12 +131,12 @@ export function HeroBooking() {
         <img
           src={settings.hero.image}
           alt={contentAr.hero.imageAlt}
-          width={1080}
+          width={1920}
           height={1080}
           fetchPriority="high"
           decoding="async"
           referrerPolicy="no-referrer"
-          className="w-full h-full object-cover object-[50%_62%]"
+          className="w-full h-full object-cover object-[50%_55%]"
         />
         <div
           aria-hidden="true"
